@@ -14,7 +14,7 @@
 &nbsp;
 <a href="https://app.daily.dev/imranimu"><img src="https://img.shields.io/badge/daily.dev-CE3DF3?style=for-the-badge&logo=dailydotdev&logoColor=white" alt="daily.dev" /></a>
 
-<br/>
+<br/><br/>
 
 <img src="https://komarev.com/ghpvc/?username=imranimu&label=Profile%20Views&color=0e75b6&style=flat-square" alt="Profile views" />
 &nbsp;
